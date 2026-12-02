@@ -1,0 +1,6 @@
+{
+  "name": "YatraAir Nepal",
+  "description": "Full-stack Nepal domestic and international flight booking platform with eSewa, Khalti, and Fonepay payments plus an AI travel concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
