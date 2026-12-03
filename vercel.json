@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/branding", "destination": "/api/branding" },
+    { "source": "/branding/:path*", "destination": "/api/branding/:path*" },
+    { "source": "/airports", "destination": "/api/airports" },
+    { "source": "/flights", "destination": "/api/flights" },
+    { "source": "/bookings", "destination": "/api/bookings" },
+    { "source": "/bookings/:path*", "destination": "/api/bookings/:path*" },
+    { "source": "/payments/:path*", "destination": "/api/payments/:path*" },
+    { "source": "/chat", "destination": "/api/chat" },
+    { "source": "/api/:path*", "destination": "/api/[...route]" }
+  ]
+}
