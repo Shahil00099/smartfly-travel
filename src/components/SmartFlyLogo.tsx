@@ -5,22 +5,24 @@ interface SmartFlyLogoProps {
   className?: string;
 }
 
-const DEFAULT_LOGO_URL = '/smartfly-logo.png';
+const DEFAULT_STAMP_LOGO_URL = '/shanti-flight-logo.png';
 
 export function SmartFlyLogo({
   customLogoUrl,
   inverted = false,
-  showWordmark = true,
+  showWordmark = false,
   className = '',
 }: SmartFlyLogoProps) {
-  const activeLogoUrl = customLogoUrl || DEFAULT_LOGO_URL;
+  const logoSrc = customLogoUrl || DEFAULT_STAMP_LOGO_URL;
 
   return (
     <span className={`inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 ${className}`}>
       <img
-        src={activeLogoUrl}
-        alt="Smart Fly logo"
-        className="h-8 w-auto max-w-[120px] object-contain rounded-sm"
+        src={logoSrc}
+        alt="Shanti Flight Travel & Tours Pvt. Ltd. logo"
+        className={`h-9 w-9 object-contain rounded-full shrink-0 ${
+          inverted ? 'bg-white p-0.5' : ''
+        }`}
       />
       {showWordmark && (
         <span
